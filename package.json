@@ -1,0 +1,39 @@
+{
+  "name": "workers-zero-wasm-og",
+  "version": "1.0.0",
+  "description": "Zero-WASM, zero-font-file, zero-dependency 1200x630 True-PNG Open Graph card engine for Cloudflare Workers, Deno, Bun, and Node using SDF geometry, vector glyphs, and Web CompressionStream('deflate').",
+  "type": "module",
+  "main": "./src/index.ts",
+  "types": "./src/index.ts",
+  "exports": {
+    ".": "./src/index.ts"
+  },
+  "files": [
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --experimental-strip-types --test test/*.test.ts"
+  },
+  "keywords": [
+    "cloudflare-workers",
+    "opengraph",
+    "og-image",
+    "png-encoder",
+    "zero-wasm",
+    "sdf",
+    "edge-rendering",
+    "hono"
+  ],
+  "homepage": "https://aibitcointutor.com/open-source",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aibitcointutor/workers-zero-wasm-og.git"
+  },
+  "author": "AI Bitcoin Tutor <support@aibitcointutor.com> (https://aibitcointutor.com)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.6.0"
+  }
+}
